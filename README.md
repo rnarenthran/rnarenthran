@@ -1,8 +1,8 @@
-## Hi, I'm Narenthran  👋
+## Hi, I'm R Narenthran  👋
 
 B.Tech ECE @ VIT Chennai · BS Electronic Systems @ IIT Madras
 
-### 🔭 What I'm working on
+###  What I'm working on
 - AI/ML-assisted metasurface design for THz absorbers
 
 ###  Learning

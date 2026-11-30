@@ -15,7 +15,7 @@ B.Tech ECE @ VIT Chennai · BS Electronic Systems @ IIT Madras
 
 
 ### 📫 Reach me
-- drrnarenthran@hgmail.com
+- drrnarenthran@gmail.com
 - https://www.linkedin.com/in/narenthran-r/
 
 ###  Stack
